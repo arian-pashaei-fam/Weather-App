@@ -1,0 +1,17 @@
+{
+  "welcome": "خوش آمدید",
+  "name": "نام",
+  "login": "ورود",
+  "logout": "خروج",
+  "searchCity": "جستجوی شهر",
+  "temperature": "دما",
+  "humidity": "رطوبت",
+  "wind": "باد",
+  "condition": "وضعیت",
+  "loading": "در حال بارگذاری...",
+  "error": "خطا در دریافت اطلاعات آب و هوا",
+  "enterName": "لطفاً نام خود را وارد کنید",
+  "pressure": "فشار",
+  "visibility": "دید",
+  "feelsLike": "احساس"
+}

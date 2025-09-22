@@ -1,0 +1,17 @@
+{
+  "welcome": "Welcome",
+  "name": "Name",
+  "login": "Login",
+  "logout": "Logout",
+  "searchCity": "Search City",
+  "temperature": "Temperature",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "condition": "Condition",
+  "loading": "Loading...",
+  "error": "Error fetching weather data",
+  "enterName": "Please enter your name",
+  "pressure": "Pressure",
+  "visibility": "Visibility",
+  "feelsLike": "Feels like"
+}
